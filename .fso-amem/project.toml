@@ -1,0 +1,6 @@
+[project]
+name = "ujang-fasteval-repl"
+slug = "ujang-fasteval-repl"
+
+[amem]
+server = "https://amem.flusci.org"
